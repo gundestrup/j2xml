@@ -1785,7 +1785,7 @@ class Table extends \Joomla\CMS\Table\Table
             if (count($associations) > 1)
             {
                 // Adding new association for these items
-                $key   = md5(json_encode($associations)); // nosemgrep: weak-crypto — non-cryptographic lookup key for #__associations, matches Joomla core // NOSONAR
+                $key   = md5(json_encode($associations)); // nosemgrep: weak-crypto — non-cryptographic lookup key for #__associations, matches Joomla core // NOSONAR // skipcq: PHP-A1004
                 $query = $db->getQuery()->clear()
                     ->insert('#__associations');
 
